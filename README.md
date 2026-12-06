@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Cap
 
-Founding engineer at **Algosoup** in London, working with clients on performance optimisation and tooling, AI and ML systems, data pipelines and web crawling, cloud infrastructure, and full-stack application development.
+Founding forward-deployed engineer at **Algosoup** in London, building performance tooling, AI/ML systems, data pipelines, cloud infrastructure, and full-stack apps for clients across sectors.
 
 ---
 
